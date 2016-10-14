@@ -1,1 +1,1 @@
-Welcome to the Introduction wiki!
+Hey y'all, welcome!
