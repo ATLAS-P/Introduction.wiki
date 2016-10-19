@@ -2,7 +2,7 @@
 
 ### Welcome to the ATLAS Python Course wiki!
 
-Here you can find **mini projects** from each session and if you get bored some **extra programming problems** ;). All of which you can find in the navigation bar to the right.
+Here you can find **mini projects** from each session and all course related information. All of which you can find in the navigation bar to the right.
 
 ### Contents
 #### Mini projects
