@@ -2,7 +2,7 @@
 * [[Home|Home]]
 * [[Course Description|Course Description]]
 * [[Course Setup|Course Setup]]
-* [[Autograder|Autograder]]
+* [[Programming Hub|null]]
 
 ## Miniprojects
 * **First session** 
