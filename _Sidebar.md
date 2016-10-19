@@ -1,7 +1,8 @@
 ## General Information
 * [[Home|Home]]
 * [[Course Description|Course Description]]
-* [[Course Setup|Course Setup]]
+* [[Course Overview|Course Overview]]
+* [[Course Reader|Course Reader]]
 * [[Programming Hub|null]]
 
 ## Miniprojects
