@@ -7,6 +7,7 @@
 
 ## Sessions
 * [[First Session|First Session]]
+
   **Mini Projects**
     * Guess the Number Inversed
 
