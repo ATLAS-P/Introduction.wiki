@@ -5,14 +5,11 @@
 * [Course Reader](https://docs.google.com/document/d/1Kse-Ln7tA7LL_KV8oynQEg_czxPqCjlzqr292LLU_NY/edit?usp=sharing)
 * [[Programming Hub|null]]
 
-## Miniprojects
-* **First session** 
+## Sessions
+* [[First Session|First Session]]
 
-* **Second session**
+* [[Second Session|Second Session]]
 
-* **Third session**
+* [[Third Session|Third Session]]
 
-* **Fourth session**
-
-##Workshop Exercises
- 
+* [[Fourth Session|Fourth Session]]
