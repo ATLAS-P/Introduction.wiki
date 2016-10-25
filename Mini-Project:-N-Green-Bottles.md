@@ -23,14 +23,12 @@ N = int(input())
 ```
 
 # Example
-For input
-
+Input:
 ```
 2
 ```
 
-The program should output
-
+Output:
 ```
 2 green bottles hanging on the wall
 2 green bottles hanging on the wall
