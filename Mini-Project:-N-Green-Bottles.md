@@ -1,4 +1,4 @@
-![](http://imgur.com/LB9vE3Q.png)
+![](http://imgur.com/z3tJEHv.png)
 
 You might know the song [*Ten Green Bottles*](https://youtu.be/T0ooQv7oHvw).
 
