@@ -1,1 +1,47 @@
-![](http://imgur.com/Ve43wy7.gif)
+![](http://imgur.com/x7CepYT.png)
+
+During the workshop, you have worked on a game in which you have to guess the game that the computer 'has in mind'.
+
+For this mini project, we would like you to write the reversed version of this game. In this game, the user keeps a number between 1 and 100 (both included) in mind, which the computer has to guess. As a response to the computer's guesses, the user gives one of the following inputs:
+* `l` (the number is lower than the guess)
+* `h` (the number is higher than the guess)
+* `c` (the computer guessed the number correctly)
+
+Your program should use these responses to quickly find the number that the user has in mind. Once it has found the correct number, it should end itself.
+
+# Example
+*The user has 44 in mind*.
+
+Output:
+```
+59
+```
+
+Input:
+```
+l
+```
+
+Output:
+```
+38
+```
+
+Input:
+```
+h
+```
+
+Output:
+```
+44
+```
+
+Input:
+```
+c
+```
+
+*The program ends itself.*
+
+Of course, the strategy that the computer uses in this example is not optimal.
