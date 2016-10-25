@@ -16,6 +16,8 @@ The same verse is repeated, each time with one bottle fewer, until none are left
 For this mini project, we would like you to write a program that sings (prints) a little variation of this song: *N* Green Bottles. The program should take a number *N* as input, and start the song with *N* bottles hanging on the wall
 
 # Code
+**Important note.** The program should only show (print) what is described in this description. Do not, for example, ask the user to give an input.
+
 Start your Python file with
 
 ```python
