@@ -9,9 +9,3 @@
 ### [[First Session|First Session]]
 **Mini Projects**
 * 
-
-### [[Second Session|Second Session]]
-
-### [[Third Session|Third Session]]
-
-### [[Fourth Session|Fourth Session]]
