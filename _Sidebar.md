@@ -6,13 +6,12 @@
 * [Programming Hub](http://atlas.ninja/)
 
 ## Sessions
-* [[First Session|First Session]]
+### [[First Session|First Session]]
+#### Mini Projects
+* 
 
-  **Mini Projects**
-    * Guess the Number Inversed
+### [[Second Session|Second Session]]
 
-* [[Second Session|Second Session]]
+### [[Third Session|Third Session]]
 
-* [[Third Session|Third Session]]
-
-* [[Fourth Session|Fourth Session]]
+### [[Fourth Session|Fourth Session]]
