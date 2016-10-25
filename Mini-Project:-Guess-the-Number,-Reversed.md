@@ -1,4 +1,4 @@
-![](http://imgur.com/x7CepYT.png)
+![](http://imgur.com/En0NHDF.png)
 
 During the workshop, you have worked on a game in which you have to guess the game that the computer 'has in mind'.
 
