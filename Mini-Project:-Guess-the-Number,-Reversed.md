@@ -10,6 +10,8 @@ For this mini project, we would like you to write the reversed version of this g
 Your program should use these responses to quickly find the number that the user has in mind. Once it has found the correct number, it should end itself.
 
 # Code
+**Important note.** The program should only show (print) what is described in this description. Do not, for example, ask the user to give an input.
+
 Start your Python file with
 
 ```python
