@@ -9,5 +9,5 @@
 ### [[First Session|First Session]]
 **Mini Projects**
 * [[N Green Bottles | Mini Project: N Green Bottles]] (–)
-* [[Guess the Number, Reversed | Mini Project: Guess the Number, Reversed]] (0&nbsp;/&nbsp;+)
-* [[Stopwatch | Mini Project: Stopwatch]] (0&nbsp;/&nbsp;+)
+* [[Guess the Number, Reversed | Mini Project: Guess the Number, Reversed]] (0)
+* [[Stopwatch | Mini Project: Stopwatch]] (+)
