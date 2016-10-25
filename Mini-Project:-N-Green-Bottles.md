@@ -9,7 +9,7 @@ The lyrics of the song is as follows:
 > And if one green bottle should accidentally fall <br>
 > There'll be 9 green bottles hanging on the wall
 
-The same verse is repeated, each time with one bottle fewer, until there are none left. The song ends with the line:
+The same verse is repeated, each time with one bottle fewer, until none are left. The song ends with the line:
 
 > There'll be no green bottles hanging on the wall
 
