@@ -8,6 +8,6 @@
 ## Sessions
 ### [[First Session|First Session]]
 **Mini Projects**
-* [[N Green Bottles, Hanging on the Wall | Mini Project: N Green Bottles, Hanging on the Wall]] (–)
+* [[N Green Bottles | Mini Project: N Green Bottles]] (–)
 * [[Stopwatch | Mini Project: Stopwatch]] (0&nbsp;/&nbsp;+)
 * [[Guess the Number, Reversed | Mini Project: Guess the Number, Reversed]] (0&nbsp;/&nbsp;+)
