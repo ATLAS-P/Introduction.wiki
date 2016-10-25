@@ -22,6 +22,8 @@ Start your Python file with
 N = int(input())
 ```
 
+to set *N*.
+
 # Example
 Input:
 ```
