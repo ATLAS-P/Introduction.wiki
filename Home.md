@@ -1,4 +1,4 @@
-![](http://imgur.com/Y9hKaoh.png)
+![](http://imgur.com/Y3YBARL.png)
 
 ### Welcome to the ATLAS Python Course wiki!
 
