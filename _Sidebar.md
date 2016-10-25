@@ -7,7 +7,7 @@
 
 ## Sessions
 ### [[First Session|First Session]]
-#### Mini Projects
+**Mini Projects**
 * 
 
 ### [[Second Session|Second Session]]
