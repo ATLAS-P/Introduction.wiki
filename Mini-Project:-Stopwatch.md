@@ -1,5 +1,12 @@
 ![](http://imgur.com/yYoY2DE.png)
 
+Everyone needs a stopwatch every now and then. After finishing this mini project successfully, you'll be able to use your own from now on!
+
+We would like you to write a program that measures the time 
+
+# Code
+**Important note.** The program should only show (print) what is described in this description. Do not, for example, ask the user to give an input.
+
 # Example
 Input:
 ```
