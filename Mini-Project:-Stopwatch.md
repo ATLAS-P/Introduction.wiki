@@ -3,9 +3,9 @@
 Everyone needs a stopwatch every now and then. After finishing this mini project successfully, you'll be able to use your own from now on!
 
 We would like you to write a program that measures the time that elapsed since the start of the program. The program should always be ready for input from the user, who has the following input options:
-* `t` (shows the elapsed time in the format *1.234 s*)
+* `t` (shows the elapsed time in the format *1.230 s*)
 * `p` (pauses the timer and shows the elapsed time, or resumes the timer)
-* `l` (ends the lap and shows the lap time in the format *Lap x: 1.234 s*)
+* `l` (ends the lap and shows the lap time in the format *Lap x: 1.230 s*)
 * `s` (shows the elapsed time and ends the program)
 
 # Code
@@ -60,7 +60,7 @@ l
 
 Output:
 ```
-Lap 1: 12.95 s
+Lap 1: 12.950 s
 ```
 
 Input:
