@@ -13,6 +13,8 @@ We would like you to write a program that measures the time that elapsed since t
 
 **Tip.** Look into Python's `time` module, and how to use it to find the current time in milliseconds.
 
+**Tip.** Look into infinite `while` loops, to make sure the program always waits for input.
+
 # Example
 Input:
 ```
