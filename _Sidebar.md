@@ -12,6 +12,10 @@
 * [[Guess the Number, Reversed | Mini Project: Guess the Number, Reversed]] (2)
 * [[Stopwatch | Mini Project: Stopwatch]] (3)
 
+**Workshop Content**
+* [[Drawing a Box | https://github.com/ATLAS-P/Introduction/tree/master/First%20Workshop/Exercises/Box%20drawing]]
+* [[Guess the Number | https://github.com/ATLAS-P/Introduction/tree/master/First%20Workshop/Exercises/Guess%20the%20number]]
+
 ### [[Second Session|Second Session]]
 
 ### [[Third Session|Third Session]]
