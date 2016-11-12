@@ -1,6 +1,6 @@
 ![](http://imgur.com/Y3YBARL.png)
 
-### Welcome to the ATLAS Python Course wiki!
+### Welcome to the ATLAS Programming in Python course wiki!
 
 Here you can find **mini projects** from each session and all course related information.
 ### Contents
