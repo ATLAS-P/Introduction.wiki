@@ -8,8 +8,8 @@
 ## Workshops
 ### [[First Workshop|First Workshop]]
 **Exercises**
-* [[Drawing Boxes | https://github.com/ATLAS-P/Introduction/tree/master/Workshop%201/Exercises/Drawing%20Boxes]]
 * [[Guess the Number | https://github.com/ATLAS-P/Introduction/tree/master/Workshop%201/Exercises/Guess%20the%20Number]]
+* [[Drawing Boxes | https://github.com/ATLAS-P/Introduction/tree/master/Workshop%201/Exercises/Drawing%20Boxes]]
 
 **Mini Projects**
 * [[N Green Bottles | Mini Project: N Green Bottles]] (1)
