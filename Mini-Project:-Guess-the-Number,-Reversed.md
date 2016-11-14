@@ -2,7 +2,7 @@
 
 During the workshop, you have worked on a game in which you have to guess the game that the computer 'has in mind'.
 
-For this mini project, we would like you to write the reversed version of this game. In this game, the user keeps a number between 1 and *N* (both included) in mind, which the computer has to guess. As a response to the computer's guesses, the user gives one of the following inputs:
+For this mini project, we would like you to write the reversed version of this game. In this game, the user keeps a number between 1 and `N` (both included) in mind, which the computer has to guess. As a response to the computer's guesses, the user gives one of the following inputs:
 * `l` (the number is lower than the guess)
 * `h` (the number is higher than the guess)
 * `c` (the computer guessed the number correctly)
@@ -18,7 +18,7 @@ Start your Python file with
 N = int(input())
 ```
 
-to set *N*.
+to set `N`. The program should guess numbers between 1 and this `N`.
 
 # Example
 Input:
