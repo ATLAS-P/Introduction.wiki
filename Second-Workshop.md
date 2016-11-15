@@ -1,6 +1,6 @@
 # Mini Projects
-| Level | Mini Project | Solution |
+| Level | Mini Project | 
 |:-----:|:-------------|:-------:|
-|   1   | [[Encryption | Encryption]] |  |
-|   2   | [[Fibonacci Series | Fibonacci Series]] | |
-|   3   | [[Calculator | Calculator]] |  |
+|   1   | [[Encryption | Encryption]] | 
+|   2   | [[Fibonacci Series | Fibonacci Series]] |
+|   3   | [[Calculator | Calculator]] | 
