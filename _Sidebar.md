@@ -17,3 +17,7 @@
 * [[Stopwatch | Stopwatch]] (3)
 
 ### [[Second Workshop|Second Workshop]]
+** Mini Projects**
+* [[Encryption | Encryption]] (1)
+* [[Fibonacci Series | Fibonacci Series]] (2)
+* [[Calculator | Calculator]] (3)
