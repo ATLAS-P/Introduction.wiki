@@ -6,6 +6,6 @@
 # Mini Projects
 | Level | Mini Project | Solution |
 |:-----:|:-------------|:-------:|
-|   1   | [[N Green Bottles | Mini Project: N Green Bottles]] | 
-|   2   | [[Guess the Number, Reversed | Mini Project: Guess the Number, Reversed]] |
-|   3   | [[Stopwatch | Mini Project: Stopwatch]] | 
+|   1   | [[N Green Bottles | N Green Bottles]] | 
+|   2   | [[Guess the Number, Reversed | Guess the Number, Reversed]] |
+|   3   | [[Stopwatch | Stopwatch]] | 
