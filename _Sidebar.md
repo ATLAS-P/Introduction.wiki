@@ -12,6 +12,6 @@
 * [[Drawing Boxes | https://github.com/ATLAS-P/Introduction/tree/master/Workshop%201/Exercises/Drawing%20Boxes]]
 
 **Mini Projects**
-* [[N Green Bottles | Mini Project: N Green Bottles]] (1)
-* [[Guess the Number, Reversed | Mini Project: Guess the Number, Reversed]] (2)
-* [[Stopwatch | Mini Project: Stopwatch]] (3)
+* [[N Green Bottles | N Green Bottles]] (1)
+* [[Guess the Number, Reversed | Guess the Number, Reversed]] (2)
+* [[Stopwatch | Stopwatch]] (3)
