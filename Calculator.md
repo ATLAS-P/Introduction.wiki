@@ -9,7 +9,7 @@ Important to know:
 * The order of operation in the input will always be unambiguous: as long as you calculate the brackets in the right order, the order in which the other operations are calculated by your program should not matter.
   * For example, `1-2-3` will never be given as input, since it could be read as `(1-2)-3=-4` or `1-(2-3)=2`.
 * The input won't contain double operators (like `--`), and won't contain negative numbers.
-* The output should be as exact as possible
+* The output should not be rounded.
 
 # Example
 Input:
