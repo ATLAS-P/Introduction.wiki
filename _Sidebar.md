@@ -17,7 +17,17 @@
 * [[Stopwatch | Stopwatch]] (3)
 
 ### [[Second Workshop|Second Workshop]]
+**Exercises**
+* [[Recursive Art | ]]
+* [[Encryption | ]]
+
 **Mini Projects**
 * [[Encryption | Encryption]] (1)
 * [[Fibonacci Series | Fibonacci Series]] (2)
 * [[Calculator | Calculator]] (3)
+
+### [[Third Workshop|Third Workshop]]
+**Mini Projects**
+* [[Hangman| ]] (1)
+* [[Recursion and Lists | ]] (2)
+* [[2048 | ]] (3)
