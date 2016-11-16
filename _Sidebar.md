@@ -28,6 +28,6 @@
 
 ### [[Third Workshop|Third Workshop]]
 **Mini Projects**
-* [[Hangman| ]] (1)
-* [[Recursion and Lists | ]] (2)
+* [[Recursion and Lists | ]] (1)
+* [[Hangman| ]] (2)
 * [[2048 | ]] (3)
