@@ -29,7 +29,8 @@
 
 ### [[Third Workshop|Third Workshop]]
 **Exercises**
-
+* [[Word Counter| ]]
+* [[Tic-Tac-Toe| ]]
 
 **Mini Projects**
 * [[Text Frame | ]] (1)
@@ -38,6 +39,6 @@
 
 ### [[Fourth Workshop|Fourth Workshop]]
 **Mini Projects**
-* [[Tic-Tac-Toe| ]] (1)
+* [[TBD| ]] (1)
 * [[Hangman| ]] (2)
 * [[2048 | ]] (3)
