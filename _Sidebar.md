@@ -35,5 +35,5 @@
 
 ### [[Fourth Workshop|Fourth Workshop]]
 **Final Projects**
-* [[Hangman| ]] (2)
-* [[2048 | ]] (3)
+* [[Hangman| ]] (3)
+* [[2048 | ]] (4)
