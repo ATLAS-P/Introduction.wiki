@@ -29,7 +29,6 @@
 
 ### [[Third Workshop|Third Workshop]]
 **Exercises**
-* [[Word Counter| ]]
 * [[Tic-Tac-Toe| ]]
 
 **Mini Projects**
