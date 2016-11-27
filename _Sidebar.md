@@ -35,7 +35,7 @@
 **Mini Projects**
 * [[Text Frame | ]] (1)
 * [[Binary Search | ]] (2)
-* [[Recursion on Lists | ]] (2)
+* [[Recursion on Lists | ]] (3)
 
 ### [[Fourth Workshop|Fourth Workshop]]
 **Mini Projects**
