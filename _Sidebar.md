@@ -30,11 +30,10 @@
 ### [[Third Workshop|Third Workshop]]
 **Mini Projects**
 * [[Text Frame | ]] (1)
+* [[Binary Search | ]] (2)
 * [[Recursion on Lists | ]] (2)
-* [[Hangman| ]] (3)
-* [[2048 | ]] (4)
 
 ### [[Fourth Workshop|Fourth Workshop]]
-**Mini Projects**
-* [[Hangman| ]] (3)
-* [[2048 | ]] (4)
+**Final Projects**
+* [[Hangman| ]] (2)
+* [[2048 | ]] (3)
