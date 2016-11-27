@@ -34,6 +34,7 @@
 * [[Recursion on Lists | ]] (2)
 
 ### [[Fourth Workshop|Fourth Workshop]]
-**Final Projects**
-* [[Hangman| ]] (3)
-* [[2048 | ]] (4)
+**Mini Projects**
+* [[Tic-Tac-Toe| ]] (1)
+* [[Hangman| ]] (2)
+* [[2048 | ]] (3)
