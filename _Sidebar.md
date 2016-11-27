@@ -28,6 +28,9 @@
 * [[Calculator | Calculator]] (3)
 
 ### [[Third Workshop|Third Workshop]]
+**Exercises**
+
+
 **Mini Projects**
 * [[Text Frame | ]] (1)
 * [[Binary Search | ]] (2)
