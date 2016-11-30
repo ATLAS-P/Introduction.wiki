@@ -17,8 +17,5 @@ Likely the most complex project on this list (well, depending on just how intens
 * Length
 * Print
 
-### Hints
-Coming soon!
-
----
+### Tip
 When you programming something 'bigger', always try to split up the program into multiple small parts (as I did for you above in hints) and do not focus on the whole (of course you need to keep it in mind). Then try to make the individual parts and repeatedly check if that part is working and only then continue to the next (so you know where the error is when something does not work).
