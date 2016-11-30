@@ -38,6 +38,6 @@
 
 ### [[Fourth Workshop|Fourth Workshop]]
 **Mini Projects**
-* [[TBD| ]] (1)
-* [[Hangman| ]] (2)
-* [[2048 | ]] (3)
+* [[TBD | ]] (1)
+* [[Hangman | Hangman]] (2)
+* [[2048 | 2048]] (3)
