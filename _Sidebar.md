@@ -19,6 +19,7 @@
 
 ### Second Workshop
 **Exercises**
+* [Loops](https://github.com/ATLAS-P/Introduction/blob/master/Workshop%202/Exercises/Loops.py)
 * [Recursive Art](https://github.com/ATLAS-P/Introduction/blob/master/Workshop%202/Exercises/Recursion.py)
 * [Encryption](https://github.com/ATLAS-P/Introduction/blob/master/Workshop%202/Exercises/Cryptography.py)
 
