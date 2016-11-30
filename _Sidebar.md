@@ -19,8 +19,8 @@
 
 ### Second Workshop
 **Exercises**
-* [[Recursive Art | ]]
-* [[Encryption | ]]
+* [Recursive Art](https://github.com/ATLAS-P/Introduction/blob/master/Workshop%202/Exercises/Recursion.py)
+* [Encryption](https://github.com/ATLAS-P/Introduction/blob/master/Workshop%202/Exercises/Cryptography.py)
 
 **Mini Projects**
 * [[Encryption | Encryption]] (1)
@@ -29,7 +29,7 @@
 
 ### Third Workshop
 **Exercises**
-* [[Tic-Tac-Toe| ]]
+* [Tic-Tac-Toe](https://github.com/ATLAS-P/Introduction/blob/master/Workshop%203/Exercises/Tic-Tac-Toe.py)
 
 **Mini Projects**
 * [[Text Frame | Text-Frame]] (1)
