@@ -7,7 +7,7 @@
 * [Think Python 2e](http://greenteapress.com/thinkpython2/thinkpython2.pdf)
 
 ## Workshops
-### [[First Workshop|First Workshop]]
+First Workshop
 **Exercises**
 * [[Guess the Number | https://github.com/ATLAS-P/Introduction/tree/master/Workshop%201/Exercises/Guess%20the%20Number]]
 * [[Drawing Boxes | https://github.com/ATLAS-P/Introduction/tree/master/Workshop%201/Exercises/Drawing%20Boxes]]
@@ -17,7 +17,7 @@
 * [[Guess the Number, Reversed | Guess the Number, Reversed]] (2)
 * [[Stopwatch | Stopwatch]] (3)
 
-### [[Second Workshop|Second Workshop]]
+Second Workshop
 **Exercises**
 * [[Recursive Art | ]]
 * [[Encryption | ]]
@@ -27,7 +27,7 @@
 * [[Fibonacci Series | Fibonacci Series]] (2)
 * [[Calculator | Calculator]] (3)
 
-### [[Third Workshop|Third Workshop]]
+Third Workshop
 **Exercises**
 * [[Tic-Tac-Toe| ]]
 
@@ -36,7 +36,7 @@
 * [[Binary Search | Binary-Search]] (2)
 * [[Recursion on Lists | Recursion-on-Lists]] (3)
 
-### [[Fourth Workshop|Fourth Workshop]]
+Fourth Workshop
 **Mini Projects**
 * [[TBD | ]] (1)
 * [[Hangman | Hangman]] (2)
