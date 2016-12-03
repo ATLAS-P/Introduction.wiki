@@ -38,7 +38,6 @@
 * [[Recursion on Lists | Recursion-on-Lists]] (3)
 
 ### Fourth Workshop
-**Mini Projects**
-* [[TBD | ]] (1)
+**Capstone Projects**
 * [[Hangman | Hangman]] (2)
 * [[2048 | 2048]] (3)
