@@ -3,7 +3,7 @@
 The goal of this project is to recreate the pen and paper game hangman! This is an open assignment and all the specifics will be left to you!
 
 ### Grading
-Since this is your final capstone project, we want you to be as creative as possible! Hence there will be no fixed inputs and outputs so you can display your 2048 however you want it to and we will look at each of them individually.
+Since this is your final capstone project, we want you to be as creative as possible! Hence there will be no fixed inputs and outputs so you can create your hangman you want it to and we will look at each of them individually.
 
 An assignment on atlas.ninja to upload you code will become available soon!
 
