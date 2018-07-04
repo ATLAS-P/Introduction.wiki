@@ -25,5 +25,5 @@ In case the value is not present in the array, output `-1`.
 After that, the program should output another integer: the number of steps it took to get to the result. For example, for the previous input:
 
 ```py
-3
+1
 ```
